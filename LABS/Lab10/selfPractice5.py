@@ -2,8 +2,8 @@
 # 4-26-2026
 # Lab 10
 # Description: A simple library checkout system using a Book class and a menu.
-# Start Time:
-# Stop Time:
+# Start Time: 10:00
+# Stop Time: 11:00
 
 
 class Book:

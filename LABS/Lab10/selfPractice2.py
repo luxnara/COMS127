@@ -2,8 +2,8 @@
 # 4-24-2026
 # Lab10
 # Description: Stores and searches contacts using a dictionary.
-# Start Time: 
-# Stop Time:
+# Start Time: 9:00
+# Stop Time: 10:00
 
 def add_contact(contacts):
     name = input("Enter contact name: ").lower()

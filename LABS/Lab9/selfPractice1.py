@@ -1,9 +1,8 @@
-# Text File Word Counter
-# Name: Yaren Congara
-# Date: April 24, 2026
-# Description: This program reads a text file, analyzes the words, and writes the results to an output file.
-#Start Time:
-#Stop Time:
+#Yaren Congara
+#4-24-2026
+#Description: This program reads a text file, analyzes the words, and writes the results to an output file.
+#Start Time: 8:00 PM
+#End Time: 9:00 PM
 
 def cleanWord(word):
    

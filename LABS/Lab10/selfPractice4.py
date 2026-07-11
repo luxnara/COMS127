@@ -2,8 +2,8 @@
 # 4-26-2026
 # Lab 10
 # Description: Simulates a dice battle game between the user and computer.
-# Start Time:
-# Stop Time:
+# Start Time: 8:00
+# Stop Time: 9:00
 
 import random
 

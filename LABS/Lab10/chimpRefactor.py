@@ -1,6 +1,6 @@
 # Name: Yaren Congara
-# Code Creation Date: April 2026
-# Lab Number: [write your lab number here]
+# 4-25-2026
+# Lab 10
 # Description: Refactored Pygame chimp game using an Entity parent class.
 
 import os

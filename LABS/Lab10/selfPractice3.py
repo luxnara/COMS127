@@ -2,8 +2,8 @@
 # 4-25-2026
 # Lab 10
 # Description: Converts temperatures and saves conversion history to a file.
-# Start Time:
-# Stop Time:
+# Start Time: 8:00
+# Stop Time: 9:00
 
 def celsius_to_fahrenheit(celsius):
     return celsius * 9 / 5 + 32

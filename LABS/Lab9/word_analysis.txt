@@ -1,0 +1,8 @@
+Text File Word Analysis
+-----------------------
+Total words: 73756
+Unique words: 6863
+Longest word: characteristically
+Most common word: the
+Most common word count: 4154
+Average word length: 4.41
